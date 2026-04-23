@@ -1,0 +1,11 @@
+nome,email,tipo_projeto,interesse,limite_credito,saldo_conta,data_cadastro
+João Silva,joao.silva@email.com,Conta Corrente,Aumentar limite,5000,1200,2024-01-10
+Maria Souza,maria.souza@email.com,Cartão de Crédito,Milhas e viagens,10000,300,2024-02-15
+Carlos Lima,carlos.lima@email.com,Conta Corrente,Investimentos,0,8500,2024-03-05
+Ana Pereira,ana.pereira@email.com,Cartão de Crédito,Cashback,7000,150,2024-01-25
+Lucas Martins,lucas.martins@email.com,Conta Digital,Facilidade mobile,0,2300,2024-04-01
+Fernanda Alves,fernanda.alves@email.com,Cartão de Crédito,Limite alto,15000,500,2024-02-20
+Bruno Rocha,bruno.rocha@email.com,Conta Corrente,Empréstimo,0,400,2024-03-18
+Juliana Costa,juliana.costa@email.com,Conta Digital,Sem tarifas,0,3200,2024-01-30
+Rafael Gomes,rafael.gomes@email.com,Cartão de Crédito,Pontos,8000,900,2024-02-28
+Patrícia Mendes,patricia.mendes@email.com,Conta Corrente,Organização financeira,0,2700,2024-03-12
